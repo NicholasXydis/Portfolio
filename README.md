@@ -149,14 +149,6 @@ Lighthouse CI enforces a minimum score of 90 across Performance, Accessibility, 
 
 **100 across all four categories** on desktop for the 3D world, with 90+ enforced in CI on every push.
 
-### SSL Labs
-
-<div align="center">
-  <img src="docs/screenshots/ssl-report.png" alt="SSL Labs report for nicholasxydis.ca" width="100%">
-</div>
-
-**Grade A+** across all four Cloudflare edge servers (IPv4 and IPv6).
-
 ### Uptime Monitoring
 
 <div align="center">
