@@ -79,8 +79,8 @@ test.describe("smoke", () => {
     for (const [i, name] of [
       /Concordia/,
       /Centre D.Auto Allard/,
-      /QUARCC Purple/,
       /Stage/,
+      /QUARCC Purple/,
     ].entries())
       await expect(cards.nth(i)).toContainText(name);
   });

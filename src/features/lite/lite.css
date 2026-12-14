@@ -334,28 +334,6 @@ html[data-lang-switch] .koi-lite .koi-pillnav__track {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 36px 30px;
   }
-
-  .koi-lite .lite-projects > article:first-child {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    grid-template-rows: auto 1fr;
-    column-gap: 28px;
-    align-content: start;
-  }
-
-  .koi-lite .lite-projects > article:first-child > .koi-card-picture {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-    align-self: start;
-    width: 100%;
-    margin: 0;
-    border-radius: calc(var(--koi-radius-card) - 4px);
-  }
-
-  .koi-lite .lite-projects > article:first-child > :not(.koi-card-picture) {
-    grid-column: 2;
-  }
 }
 
 .koi-lite .lite-projects > article {

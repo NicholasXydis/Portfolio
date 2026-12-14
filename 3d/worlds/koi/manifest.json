@@ -4401,31 +4401,17 @@
   ],
   "screen": {
     "slides": [
-      "/3d/worlds/koi/slides_lit/title_mcgill-fiam-hackathon.webp",
-      "/3d/worlds/koi/slides_lit/still_mcgill-fiam-hackathon.webp",
       "/3d/worlds/koi/slides_lit/title_stage.webp",
       "/3d/worlds/koi/slides_lit/still_stage.webp",
       "/3d/worlds/koi/slides_lit/title_banklite.webp",
       "/3d/worlds/koi/slides_lit/still_banklite.webp",
-      "/3d/worlds/koi/slides_lit/title_cs-resource-hub.webp",
-      "/3d/worlds/koi/slides_lit/still_cs-resource-hub.webp",
+      "/3d/worlds/koi/slides_lit/title_mcgill-fiam-hackathon.webp",
+      "/3d/worlds/koi/slides_lit/still_mcgill-fiam-hackathon.webp",
       "/3d/worlds/koi/slides_lit/title_centre-auto-allard.webp",
       "/3d/worlds/koi/slides_lit/still_centre-auto-allard.webp"
     ],
     "seconds": 6.0,
     "items": [
-      {
-        "id": "mcgill-fiam-hackathon",
-        "file": "/3d/worlds/koi/slides_lit/title_mcgill-fiam-hackathon.webp",
-        "kind": "title",
-        "seconds": 2.5
-      },
-      {
-        "id": "mcgill-fiam-hackathon",
-        "file": "/3d/worlds/koi/slides_lit/still_mcgill-fiam-hackathon.webp",
-        "kind": "still",
-        "seconds": 6.0
-      },
       {
         "id": "stage",
         "file": "/3d/worlds/koi/slides_lit/title_stage.webp",
@@ -4451,14 +4437,14 @@
         "seconds": 6.0
       },
       {
-        "id": "cs-resource-hub",
-        "file": "/3d/worlds/koi/slides_lit/title_cs-resource-hub.webp",
+        "id": "mcgill-fiam-hackathon",
+        "file": "/3d/worlds/koi/slides_lit/title_mcgill-fiam-hackathon.webp",
         "kind": "title",
         "seconds": 2.5
       },
       {
-        "id": "cs-resource-hub",
-        "file": "/3d/worlds/koi/slides_lit/still_cs-resource-hub.webp",
+        "id": "mcgill-fiam-hackathon",
+        "file": "/3d/worlds/koi/slides_lit/still_mcgill-fiam-hackathon.webp",
         "kind": "still",
         "seconds": 6.0
       },
@@ -4480,7 +4466,7 @@
       "still": 6.0
     },
     "poster_index": 1,
-    "poster": "/3d/worlds/koi/slides_lit/still_mcgill-fiam-hackathon.webp"
+    "poster": "/3d/worlds/koi/slides_lit/still_stage.webp"
   },
   "tea": {
     "loop": 20.0,

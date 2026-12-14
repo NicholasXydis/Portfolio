@@ -8,7 +8,6 @@ const FULL_BLEED = new Set([
   "akuna.png",
   "cda.webp",
   "centre-auto-allard.ico",
-  "cs-resource-hub.svg",
   "quarcc-purple.svg",
   "quarcc.jpg",
   "unity.svg",

@@ -107,8 +107,8 @@ function useHighlights(): Highlight[] {
       href: job.companyUrl && pickUrl(job.companyUrl, locale),
     });
   for (const [slug, noteKey, detailKey] of [
-    ["mcgill-fiam-hackathon", "world.noteFinalist", "world.hackathonName"],
     ["stage", "world.noteInstalls", null],
+    ["mcgill-fiam-hackathon", "world.noteFinalist", "world.hackathonName"],
   ] as const) {
     const project = projects.find((p) => p.slug === slug);
     if (project)

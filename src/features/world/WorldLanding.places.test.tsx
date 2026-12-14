@@ -235,14 +235,14 @@ describe("WorldLanding", { timeout: 20000 }, () => {
     expect(links.map((a) => a.textContent)).toEqual([
       "Concordia University",
       "Centre D'Auto Allard",
-      "QUARCC Purple",
       "Stage",
+      "QUARCC Purple",
     ]);
     expect(links.map((a) => a.getAttribute("href"))).toEqual([
       "https://www.concordia.ca/academics/undergraduate/computer-science.html",
       "https://centredautoallard.ca/en/",
-      "https://quarccpurple.ca",
       "https://pypi.org/project/stage-cli/",
+      "https://quarccpurple.ca",
     ]);
     for (const a of links) {
       expect(a).toHaveAttribute("target", "_blank");
@@ -269,14 +269,14 @@ describe("WorldLanding", { timeout: 20000 }, () => {
         "Apr 2022 – Feb 2026",
       ],
       [
-        "QUARCC Purple",
-        "McGill-FIAM Asset Management Hackathon",
-        "Top 10 Internationally",
-      ],
-      [
         "Stage",
         "Open-Source CS Internship Search Engine",
         "500+ PyPI Installs",
+      ],
+      [
+        "QUARCC Purple",
+        "McGill-FIAM Asset Management Hackathon",
+        "Top 10 Internationally",
       ],
     ]);
   });
@@ -295,14 +295,14 @@ describe("WorldLanding", { timeout: 20000 }, () => {
     expect(links.map((a) => a.textContent)).toEqual([
       "Université Concordia",
       "Centre D'Auto Allard",
-      "QUARCC Purple",
       "Stage",
+      "QUARCC Purple",
     ]);
     expect(links.map((a) => a.getAttribute("href"))).toEqual([
       "https://www.concordia.ca/fr/etudes/programmes-de-1er-cycle/informatique.html",
       "https://centredautoallard.ca/fr/",
-      "https://quarccpurple.ca",
       "https://pypi.org/project/stage-cli/",
+      "https://quarccpurple.ca",
     ]);
     const lines = within(list)
       .getAllByRole("listitem")
@@ -317,14 +317,14 @@ describe("WorldLanding", { timeout: 20000 }, () => {
         "avr. 2022 – févr. 2026",
       ],
       [
-        "QUARCC Purple",
-        "Hackathon en gestion d'actifs McGill-FIAM",
-        "Top 10 international",
-      ],
-      [
         "Stage",
         "Moteur de recherche open source de stages en informatique",
         "500+ installations PyPI",
+      ],
+      [
+        "QUARCC Purple",
+        "Hackathon en gestion d'actifs McGill-FIAM",
+        "Top 10 international",
       ],
     ]);
   });

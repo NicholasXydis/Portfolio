@@ -1,37 +1,5 @@
 [
   {
-    "slug": "mcgill-fiam-hackathon",
-    "title": {
-      "en": "QUARCC Purple",
-      "fr": "QUARCC Purple"
-    },
-    "subtitle": {
-      "en": "International Finalist @ McGill-FIAM Hackathon",
-      "fr": "Finaliste international au Hackathon McGill-FIAM"
-    },
-    "subtitleUrl": {
-      "en": "https://hackathonfiam-ia.com/",
-      "fr": "https://hackathonfiam-ia.com/fr/"
-    },
-    "startDate": "2026-09-01",
-    "endDate": "2026-11-01",
-    "lastUpdated": "2026-11-02",
-    "tags": ["Python", "LightGBM", "TypeScript", "React", "WebGL"],
-    "summary": {
-      "en": "A $1B market-neutral fund that took QUARCC Purple to the international finals of the McGill-FIAM Asset Management Hackathon, built with machine learning stock selection, portfolio optimization and local LLM agents.",
-      "fr": "Un fonds de 1 G$ neutre au marché qui a mené QUARCC Purple en finale internationale du Hackathon en gestion d'actifs McGill-FIAM, bâti sur la sélection de titres par apprentissage automatique, l'optimisation de portefeuille et des agents LLM locaux."
-    },
-    "body": {
-      "en": "Led QUARCC Purple to be selected as 1 of 10 finalists against teams from Canada, the US, and Europe, pitching our $1B market-neutral fund to 12 judges including senior investors from BlackRock and Fidelity.\nOptimized 300 stocks via E-LASSO, LightGBM, cvxpy for a 4.21 out-of-sample Sortino, 0.52% Ulcer, 0.01 beta.\nRan 8 local Gemma 4 LLM agents to read filings, find hidden risks, and simulate how AI investors crowd trades.\nShipped a TypeScript, React, and WebGL website explaining our fund with a 3D tour and an AI-narrated film.",
-      "fr": "Mené QUARCC Purple jusqu'en finale parmi 10 équipes du Canada, des États-Unis et d'Europe, en présentant notre fonds de 1 G$ neutre au marché à 12 juges, dont des experts de BlackRock et de Fidelity.\nOptimisé 300 actions via E-LASSO, LightGBM et cvxpy : Sortino 4,21 hors échantillon, Ulcer 0,52 %, bêta 0,01.\nDéployé 8 agents LLM Gemma 4 locaux pour lire des rapports, déceler des risques et simuler l'effet de foule des IA.\nRéalisé un site TypeScript, React et WebGL expliquant notre fonds par une visite 3D et un film narré par IA."
-    },
-    "website": "https://quarccpurple.ca",
-    "repo": "https://github.com/NicholasXydis/QuarccPurple",
-    "icon": "/project-icons/quarcc-purple.svg",
-    "image": "/projects/mcgill-fiam-hackathon.jpg",
-    "featured": true
-  },
-  {
     "slug": "stage",
     "title": {
       "en": "Stage",
@@ -95,32 +63,36 @@
     "featured": false
   },
   {
-    "slug": "cs-resource-hub",
+    "slug": "mcgill-fiam-hackathon",
     "title": {
-      "en": "CS Resource Hub",
-      "fr": "CS Resource Hub"
+      "en": "QUARCC Purple",
+      "fr": "QUARCC Purple"
     },
     "subtitle": {
-      "en": "Resource Directory for Canadian CS Students",
-      "fr": "Ressources pour étudiants canadiens en informatique"
+      "en": "International Finalist @ McGill-FIAM Hackathon",
+      "fr": "Finaliste international au Hackathon McGill-FIAM"
     },
-    "startDate": "2026-06-01",
-    "endDate": "2026-09-01",
+    "subtitleUrl": {
+      "en": "https://hackathonfiam-ia.com/",
+      "fr": "https://hackathonfiam-ia.com/fr/"
+    },
+    "startDate": "2026-09-01",
+    "endDate": "2026-11-01",
     "lastUpdated": "2026-11-02",
-    "tags": ["Python", "TypeScript", "React", "Vite"],
+    "tags": ["Python", "LightGBM", "TypeScript", "React", "WebGL"],
     "summary": {
-      "en": "A curated, automated dataset of Canadian Computer Science student resources, built around a single validated source of truth using Python.",
-      "fr": "Un répertoire organisé et automatisé de ressources pour étudiants en informatique au Canada, bâti autour d'une source de vérité unique et validée à l'aide de Python."
+      "en": "A $1B market-neutral fund that took QUARCC Purple to the international finals of the McGill-FIAM Asset Management Hackathon, built with machine learning stock selection, portfolio optimization and local LLM agents.",
+      "fr": "Un fonds de 1 G$ neutre au marché qui a mené QUARCC Purple en finale internationale du Hackathon en gestion d'actifs McGill-FIAM, bâti sur la sélection de titres par apprentissage automatique, l'optimisation de portefeuille et des agents LLM locaux."
     },
     "body": {
-      "en": "Designed a Python-powered data platform helping Canadian Computer Science students discover 330+ curated resources, with a single JSON dataset deterministically generating the website and project artifacts.\nCreated a contribution pipeline enforcing schema, duplicate, and link checks pre-merge while generating 6 artifacts.\nOrchestrated CI/CD across 15 GitHub Actions workflows with approval-gated Cloudflare Pages deployments.\nExecuted 375 tests, 5 browser targets, and 22 viewports, plus CodeQL and 100/100 Lighthouse scores.",
-      "fr": "Créé une plateforme Python guidant les étudiants canadiens en informatique vers 330+ ressources, un seul fichier JSON produisant le site et les artefacts.\nÉtabli un pipeline imposant des contrôles de schéma, doublons et liens avant fusion, produisant 6 artefacts.\nOrchestré le CI/CD sur 15 flux GitHub Actions avec déploiements Cloudflare Pages approuvés.\nExécuté 375 tests sur 5 navigateurs et 22 tailles d'écran, avec CodeQL et Lighthouse 100/100."
+      "en": "Led QUARCC Purple to be selected as 1 of 10 finalists against teams from Canada, the US, and Europe, pitching our $1B market-neutral fund to 12 judges including senior investors from BlackRock and Fidelity.\nOptimized 300 stocks via E-LASSO, LightGBM, cvxpy for a 4.21 out-of-sample Sortino, 0.52% Ulcer, 0.01 beta.\nRan 8 local Gemma 4 LLM agents to read filings, find hidden risks, and simulate how AI investors crowd trades.\nShipped a TypeScript, React, and WebGL website explaining our fund with a 3D tour and an AI-narrated film.",
+      "fr": "Mené QUARCC Purple jusqu'en finale parmi 10 équipes du Canada, des États-Unis et d'Europe, en présentant notre fonds de 1 G$ neutre au marché à 12 juges, dont des experts de BlackRock et de Fidelity.\nOptimisé 300 actions via E-LASSO, LightGBM et cvxpy : Sortino 4,21 hors échantillon, Ulcer 0,52 %, bêta 0,01.\nDéployé 8 agents LLM Gemma 4 locaux pour lire des rapports, déceler des risques et simuler l'effet de foule des IA.\nRéalisé un site TypeScript, React et WebGL expliquant notre fonds par une visite 3D et un film narré par IA."
     },
-    "website": "https://csresourcehub.ca",
-    "repo": "https://github.com/NicholasXydis/CSResourceHub",
-    "icon": "/project-icons/cs-resource-hub.svg",
-    "image": "/projects/cs-resource-hub.jpg",
-    "featured": false
+    "website": "https://quarccpurple.ca",
+    "repo": "https://github.com/NicholasXydis/QuarccPurple",
+    "icon": "/project-icons/quarcc-purple.svg",
+    "image": "/projects/mcgill-fiam-hackathon.jpg",
+    "featured": true
   },
   {
     "slug": "centre-auto-allard",
